@@ -1,10 +1,6 @@
 # Lunar Base Resource Management API
 
-[![Spring Boot](https://img.shields.io/badge/Spring%20Boot-3.2.0-green?style=flat-square&logo=spring-boot)](https://spring.io/projects/spring-boot)
-[![Java](https://img.shields.io/badge/Java-17-orange?style=flat-square&logo=java)](https://www.oracle.com/java/)
-[![Maven](https://img.shields.io/badge/Maven-3.8%2B-blue?style=flat-square&logo=apache-maven)](https://maven.apache.org/)
-[![H2 Database](https://img.shields.io/badge/H2%20Database-2.2-blue?style=flat-square)](https://h2database.com/)
-[![License](https://img.shields.io/badge/License-MIT-green?style=flat-square)](LICENSE)
+
 
 ---
 
